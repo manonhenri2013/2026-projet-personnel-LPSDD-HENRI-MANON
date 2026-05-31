@@ -1,0 +1,149 @@
+Glottocode,Name,Family,Macroarea,Politeness,Verbal_Agreement,Inclusive_Exclusive
+abun1252,Abun,Abun,Papunesia,No distinction,No,No
+west2632,Acoma,Keresan,North America,No distinction,Yes,No
+egyp1253,Arabic (Egyptian),Afro-Asiatic,Africa,No distinction,Yes,No
+ainu1240,Ainu,Ainu,Eurasia,Binary distinction (T/V),Yes,Yes
+alam1246,Alamblak,Sepik,Papunesia,No distinction,Yes,No
+apur1254,Apurinã,Arawakan,South America,No distinction,Yes,No
+nucl1235,Armenian (Eastern),Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+buki1249,Arapesh (Mountain),Torricelli,Papunesia,No distinction,Yes,No
+awac1239,Awa Pit,Barbacoan,South America,No distinction,Yes,No
+cent2142,Aymara (Central),Aymaran,South America,No distinction,Yes,Yes
+bagi1246,Bagirmi,Central Sudanic,Africa,No distinction,Yes,No
+bamb1269,Bambara,Mande,Africa,No distinction,No,No
+bret1244,Breton,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+brah1256,Brahui,Dravidian,Eurasia,No distinction,Yes,No
+brib1243,Bribri,Chibchan,North America,No distinction,Yes,Yes
+nucl1310,Burmese,Sino-Tibetan,Eurasia,Pronoun avoidance,No,No
+bara1380,Barasano,Tucanoan,South America,No distinction,Yes,Yes
+basq1248,Basque,Basque,Eurasia,Binary distinction (T/V),Yes,No
+bata1289,Batak (Toba),Austronesian,Papunesia,Binary distinction (T/V),Yes,Yes
+buru1296,Burushaski,Burushaski,Eurasia,No distinction,Yes,No
+cham1312,Chamorro,Austronesian,Papunesia,No distinction,Yes,Yes
+chuk1273,Chukchi,Chukotko-Kamchatkan,Eurasia,No distinction,Yes,No
+coma1245,Comanche,Uto-Aztecan,North America,No distinction,No,Yes
+copt1239,Coptic,Afro-Asiatic,Africa,No distinction,No,Yes
+plai1258,Cree (Plains),Algic,North America,No distinction,Yes,No
+cayu1262,Cayuvava,Cayuvava,South America,No distinction,Yes,Yes
+dumi1241,Dumi,Sino-Tibetan,Eurasia,No distinction,Yes,Yes
+dani1285,Danish,Indo-European,Eurasia,Binary distinction (T/V),No,No
+dutc1256,Dutch,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+dyir1250,Dyirbal,Pama-Nyungan,Australia,No distinction,No,Yes
+stan1293,English,Indo-European,Eurasia,No distinction,Yes,No
+even1259,Evenki,Altaic,Eurasia,No distinction,Yes,Yes
+ewee1241,Ewe,Niger-Congo,Africa,No distinction,Yes,No
+fiji1243,Fijian,Austronesian,Papunesia,Binary distinction (T/V),No,Yes
+finn1318,Finnish,Uralic,Eurasia,Binary distinction (T/V),Yes,No
+stan1290,French,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+furr1244,Fur,Fur,Africa,No distinction,Yes,No
+garo1247,Garo,Sino-Tibetan,Eurasia,No distinction,No,Yes
+nucl1302,Georgian,Kartvelian,Eurasia,Binary distinction (T/V),Yes,No
+goon1238,Gooniyandi,Bunuban,Australia,No distinction,Yes,No
+mode1248,Greek (Modern),Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+kala1399,Greenlandic (West),Eskimo-Aleut,Eurasia,No distinction,Yes,No
+para1311,Guaraní,Tupian,South America,No distinction,Yes,Yes
+hata1243,Hatam,Hatim-Mansim,Papunesia,No distinction,Yes,Yes
+haus1257,Hausa,Afro-Asiatic,Africa,No distinction,No,No
+hawa1245,Hawaiian,Austronesian,Papunesia,No distinction,No,Yes
+hebr1245,Hebrew (Modern),Afro-Asiatic,Eurasia,No distinction,Yes,No
+hind1269,Hindi,Indo-European,Eurasia,Multiple distinctions,No,No
+hixk1239,Hixkaryana,Cariban,South America,No distinction,Yes,Yes
+hung1274,Hungarian,Uralic,Eurasia,Multiple distinctions,Yes,No
+nucl1417,Igbo,Niger-Congo,Africa,No distinction,Yes,Yes
+imon1245,Imonda,Border,Papunesia,No distinction,Yes,Yes
+iris1253,Irish,Indo-European,Eurasia,No distinction,Yes,No
+iraq1241,Iraqw,Afro-Asiatic,Africa,No distinction,Yes,No
+ital1282,Italian,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+nucl1643,Japanese,Japanese,Eurasia,Pronoun avoidance,No,No
+kamb1299,Kambera,Austronesian,Papunesia,No distinction,Yes,Yes
+kash1277,Kashmiri,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+kaya1319,Kayardild,Tangkic,Australia,No distinction,No,Yes
+kera1255,Kera,Afro-Asiatic,Africa,No distinction,No,Yes
+koro1298,Koromfe,Niger-Congo,Africa,Binary distinction (T/V),No,No
+halh1238,Khalkha,Altaic,Eurasia,Binary distinction (T/V),No,No
+cent1989,Khmer,Austro-Asiatic,Eurasia,Pronoun avoidance,No,Yes
+nama1264,Nama,Khoe-Kwadi,Africa,Binary distinction (T/V),No,Yes
+khas1269,Khasi,Austro-Asiatic,Eurasia,Binary distinction (T/V),No,No
+kiow1266,Kiowa,Kiowa-Tanoan,North America,No distinction,Yes,No
+kili1267,Kilivila,Austronesian,Papunesia,No distinction,Yes,Yes
+nucl1305,Kannada,Dravidian,Eurasia,Multiple distinctions,Yes,No
+kuna1268,Kunama,Kunama,Africa,No distinction,Yes,Yes
+cent2050,Kanuri,Saharan,Africa,No distinction,Yes,No
+kobo1249,Kobon,Trans-New Guinea,Papunesia,No distinction,Yes,No
+koon1244,Kongo,Niger-Congo,Africa,No distinction,Yes,No
+kore1280,Korean,Korean,Eurasia,Pronoun avoidance,No,No
+kosr1238,Kosraean,Austronesian,Papunesia,Binary distinction (T/V),No,Yes
+karo1304,Karok,Hokan,North America,No distinction,Yes,No
+kron1241,Krongo,Kadu,Africa,No distinction,Yes,Yes
+koyr1242,Koyraboro Senni,Songhay,Africa,No distinction,No,No
+kute1249,Kutenai,Kutenai,North America,No distinction,No,No
+east2342,Kayah Li (Eastern),Sino-Tibetan,Eurasia,No distinction,No,No
+lang1324,Lango,Eastern Sudanic,Africa,No distinction,Yes,No
+latv1249,Latvian,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+lavu1241,Lavukaleve,Solomons East Papuan,Papunesia,No distinction,Yes,Yes
+lezg1247,Lezgian,Nakh-Daghestanian,Eurasia,No distinction,No,No
+limb1266,Limbu,Sino-Tibetan,Eurasia,No distinction,No,Yes
+lith1251,Lithuanian,Indo-European,Eurasia,Multiple distinctions,Yes,No
+luva1239,Luvale,Niger-Congo,Africa,Binary distinction (T/V),Yes,No
+plat1254,Malagasy,Austronesian,Africa,No distinction,Yes,Yes
+maor1246,Maori,Austronesian,Papunesia,No distinction,No,Yes
+mapu1245,Mapudungun,Araucanian,South America,No distinction,Yes,No
+mari1440,Maricopa,Hokan,North America,No distinction,Yes,No
+maun1240,Maung,Iwaidjan,Australia,No distinction,Yes,Yes
+maib1239,Maybrat,Maybrat,Papunesia,No distinction,Yes,No
+mara1378,Marathi,Indo-European,Eurasia,Multiple distinctions,Yes,Yes
+mbul1263,Mangap-Mbula,Austronesian,Papunesia,No distinction,Yes,Yes
+mand1415,Mandarin,Sino-Tibetan,Eurasia,Binary distinction (T/V),No,Yes
+murl1244,Murle,Eastern Sudanic,Africa,No distinction,Yes,Yes
+mart1255,Martuthunira,Pama-Nyungan,Australia,No distinction,No,Yes
+sout2985,Miwok (Southern Sierra),Penutian,North America,No distinction,Yes,Yes
+mang1381,Mangarrayi,Mangarrayi-Maran,Australia,No distinction,Yes,Yes
+mala1464,Malayalam,Dravidian,Eurasia,Multiple distinctions,No,Yes
+nepa1254,Nepali,Indo-European,Eurasia,Multiple distinctions,Yes,No
+nezp1238,Nez Perce,Penutian,North America,No distinction,Yes,Yes
+wang1291,Ngiyambaa,Pama-Nyungan,Australia,No distinction,No,Yes
+nort2957,Nahuatl (North Puebla),Uto-Aztecan,North America,Binary distinction (T/V),Yes,No
+tete1251,Nahuatl (Tetelcingo),Uto-Aztecan,North America,Multiple distinctions,Yes,No
+noon1242,Noon,Niger-Congo,Africa,No distinction,Yes,Yes
+ngit1239,Ngiti,Central Sudanic,Africa,No distinction,Yes,Yes
+mezq1235,Otomí (Mezquital),Oto-Manguean,North America,No distinction,Yes,Yes
+paiw1248,Paiwan,Austronesian,Papunesia,No distinction,Yes,Yes
+panj1256,Panjabi,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+pipi1250,Pipil,Uto-Aztecan,North America,No distinction,Yes,No
+pohn1238,Pohnpeian,Austronesian,Papunesia,Multiple distinctions,No,Yes
+poli1260,Polish,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+port1283,Portuguese,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+west2369,Persian,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+imba1240,Quechua (Imbabura),Quechuan,South America,Binary distinction (T/V),Yes,No
+rapa1244,Rapanui,Austronesian,Papunesia,No distinction,No,Yes
+russ1263,Russian,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+sina1266,Sinaugoro,Austronesian,Papunesia,No distinction,Yes,Yes
+sanu1240,Sanuma,Yanomam,South America,No distinction,Yes,Yes
+nucl1632,Sentani,Sentanic,Papunesia,No distinction,Yes,Yes
+soma1255,Somali,Afro-Asiatic,Africa,No distinction,Yes,Yes
+suen1241,Suena,Trans-New Guinea,Papunesia,Binary distinction (T/V),Yes,Yes
+supy1237,Supyire,Niger-Congo,Africa,No distinction,No,No
+swah1253,Swahili,Niger-Congo,Africa,No distinction,Yes,No
+swed1254,Swedish,Indo-European,Eurasia,Binary distinction (T/V),No,No
+east2440,Taba,Austronesian,Papunesia,Binary distinction (T/V),Yes,Yes
+taga1270,Tagalog,Austronesian,Papunesia,Multiple distinctions,No,Yes
+tawa1275,Tawala,Austronesian,Papunesia,No distinction,Yes,Yes
+tibe1272,Tibetan (Standard Spoken),Sino-Tibetan,Eurasia,Binary distinction (T/V),No,No
+tiwi1244,Tiwi,Tiwian,Australia,No distinction,Yes,No
+tami1289,Tamil,Dravidian,Eurasia,Multiple distinctions,Yes,Yes
+tetu1245,Tetun,Austronesian,Papunesia,Binary distinction (T/V),Yes,Yes
+tuka1248,Tukang Besi,Austronesian,Papunesia,Multiple distinctions,Yes,No
+nucl1301,Turkish,Altaic,Eurasia,Binary distinction (T/V),Yes,No
+urav1235,Ura,Austronesian,Papunesia,No distinction,Yes,Yes
+viet1252,Vietnamese,Austro-Asiatic,Eurasia,Pronoun avoidance,No,Yes
+wamb1258,Wambaya,Mirndi,Australia,No distinction,No,Yes
+wari1268,Wari',Chapacura-Wanham,South America,No distinction,No,Yes
+wels1247,Welsh,Indo-European,Eurasia,Binary distinction (T/V),Yes,No
+wara1303,Warao,Warao,South America,No distinction,Yes,No
+yagu1244,Yagua,Peba-Yaguan,South America,No distinction,Yes,Yes
+yaqu1251,Yaqui,Uto-Aztecan,North America,No distinction,Yes,No
+yuca1254,Yucatec,Mayan,North America,No distinction,Yes,Yes
+yima1243,Yimas,Ramu-Lower Sepik,Papunesia,No distinction,Yes,No
+yind1247,Yindjibarndi,Pama-Nyungan,Australia,No distinction,No,Yes
+yuro1248,Yurok,Algic,North America,No distinction,No,No
+zulu1248,Zulu,Niger-Congo,Africa,No distinction,Yes,No
